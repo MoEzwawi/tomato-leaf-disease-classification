@@ -329,6 +329,9 @@ tomato-leaf-disease-classification/
 │   ├── 03_cnn_transfer_learning.ipynb
 │   └── 04_model_comparison.ipynb
 │
+├── report/
+│   └── technical_report.pdf
+│
 ├── requirements.txt
 ├── README.md
 └── .gitignore
